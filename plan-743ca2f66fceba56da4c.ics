@@ -36,7 +36,7 @@ DESCRIPTION:Week 1. Specifics set by your trainer.
 END:VEVENT
 BEGIN:VEVENT
 UID:w1-tue-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 TRANSP:TRANSPARENT
@@ -45,16 +45,17 @@ DESCRIPTION:Easy 3 mi + 4x20s strides\nPurpose of week: Re-entry: easy mile
  s and strides to confirm the foot\, back and legs tolerate running again. 
  Saturday run paused for sore legs.\nPhase: Recover from the NYC Marathon D
  NF and\, on your doctor's advice\, ramp up very slowly through December\, 
- with long runs capped at 9 miles until 2027. Weeks 3-6 are a focused 10K b
- uild (threshold\, sub-threshold and race-pace work) for the Boca 10K on De
- c 27. Reassess in January.\nPace: Easy 9:40-10:30\; strides ~7:20 (20s)\nS
- hoe: Clifton Pro\nWeek 1\, 1 Recovery & slow ramp\, 15 mi total\nNote: Eas
- y runs plus strides (relaxed\, 20 s). Check urine color\, lateral foot\, l
- ow back (<=2/10). Saturday run paused while legs recover (strength only).
+ with long runs capped at 9 miles until 2027. Weeks 3-5 were a focused 10K-
+ style block; the planned Boca 10K on Dec 27 was dropped. Weeks 6-7 are a l
+ ighter heat-adaptation stretch in Boca. Reassess in January.\nPace: Easy 9
+ :40-10:30\; strides ~7:20 (20s)\nShoe: Clifton Pro\nWeek 1\, 1 Recovery & 
+ slow ramp\, 15 mi total\nNote: Easy runs plus strides (relaxed\, 20 s). Ch
+ eck urine color\, lateral foot\, low back (<=2/10). Saturday run paused wh
+ ile legs recover (strength only).
 END:VEVENT
 BEGIN:VEVENT
 UID:w1-wed-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 TRANSP:TRANSPARENT
@@ -63,16 +64,17 @@ DESCRIPTION:Easy 3 mi\nPurpose of week: Re-entry: easy miles and strides to
   confirm the foot\, back and legs tolerate running again. Saturday run pau
  sed for sore legs.\nPhase: Recover from the NYC Marathon DNF and\, on your
   doctor's advice\, ramp up very slowly through December\, with long runs c
- apped at 9 miles until 2027. Weeks 3-6 are a focused 10K build (threshold\
- , sub-threshold and race-pace work) for the Boca 10K on Dec 27. Reassess i
- n January.\nPace: Easy 9:40-10:30/mi\, HR <=150\nShoe: Clifton Pro\nWeek 1
- \, 1 Recovery & slow ramp\, 15 mi total\nNote: Easy runs plus strides (rel
- axed\, 20 s). Check urine color\, lateral foot\, low back (<=2/10). Saturd
- ay run paused while legs recover (strength only).
+ apped at 9 miles until 2027. Weeks 3-5 were a focused 10K-style block; the
+  planned Boca 10K on Dec 27 was dropped. Weeks 6-7 are a lighter heat-adap
+ tation stretch in Boca. Reassess in January.\nPace: Easy 9:40-10:30/mi\, H
+ R <=150\nShoe: Clifton Pro\nWeek 1\, 1 Recovery & slow ramp\, 15 mi total\
+ nNote: Easy runs plus strides (relaxed\, 20 s). Check urine color\, latera
+ l foot\, low back (<=2/10). Saturday run paused while legs recover (streng
+ th only).
 END:VEVENT
 BEGIN:VEVENT
 UID:w1-thu-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 TRANSP:TRANSPARENT
@@ -81,12 +83,13 @@ DESCRIPTION:Easy 4 mi + 4x20s strides\nPurpose of week: Re-entry: easy mile
  s and strides to confirm the foot\, back and legs tolerate running again. 
  Saturday run paused for sore legs.\nPhase: Recover from the NYC Marathon D
  NF and\, on your doctor's advice\, ramp up very slowly through December\, 
- with long runs capped at 9 miles until 2027. Weeks 3-6 are a focused 10K b
- uild (threshold\, sub-threshold and race-pace work) for the Boca 10K on De
- c 27. Reassess in January.\nPace: Easy 9:40-10:30\; strides ~7:20 (20s)\nS
- hoe: Clifton Pro\nWeek 1\, 1 Recovery & slow ramp\, 15 mi total\nNote: Eas
- y runs plus strides (relaxed\, 20 s). Check urine color\, lateral foot\, l
- ow back (<=2/10). Saturday run paused while legs recover (strength only).
+ with long runs capped at 9 miles until 2027. Weeks 3-5 were a focused 10K-
+ style block; the planned Boca 10K on Dec 27 was dropped. Weeks 6-7 are a l
+ ighter heat-adaptation stretch in Boca. Reassess in January.\nPace: Easy 9
+ :40-10:30\; strides ~7:20 (20s)\nShoe: Clifton Pro\nWeek 1\, 1 Recovery & 
+ slow ramp\, 15 mi total\nNote: Easy runs plus strides (relaxed\, 20 s). Ch
+ eck urine color\, lateral foot\, low back (<=2/10). Saturday run paused wh
+ ile legs recover (strength only).
 END:VEVENT
 BEGIN:VEVENT
 UID:w1-sat-run@training.stulberger.com
@@ -99,7 +102,7 @@ DESCRIPTION:Week 1
 END:VEVENT
 BEGIN:VEVENT
 UID:w1-sun-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 TRANSP:TRANSPARENT
@@ -108,12 +111,13 @@ DESCRIPTION:Easy 5 mi\nPurpose of week: Re-entry: easy miles and strides to
   confirm the foot\, back and legs tolerate running again. Saturday run pau
  sed for sore legs.\nPhase: Recover from the NYC Marathon DNF and\, on your
   doctor's advice\, ramp up very slowly through December\, with long runs c
- apped at 9 miles until 2027. Weeks 3-6 are a focused 10K build (threshold\
- , sub-threshold and race-pace work) for the Boca 10K on Dec 27. Reassess i
- n January.\nPace: Easy 9:40-10:30/mi\, HR <=150\nShoe: Clifton Pro\nWeek 1
- \, 1 Recovery & slow ramp\, 15 mi total\nNote: Easy runs plus strides (rel
- axed\, 20 s). Check urine color\, lateral foot\, low back (<=2/10). Saturd
- ay run paused while legs recover (strength only).
+ apped at 9 miles until 2027. Weeks 3-5 were a focused 10K-style block; the
+  planned Boca 10K on Dec 27 was dropped. Weeks 6-7 are a lighter heat-adap
+ tation stretch in Boca. Reassess in January.\nPace: Easy 9:40-10:30/mi\, H
+ R <=150\nShoe: Clifton Pro\nWeek 1\, 1 Recovery & slow ramp\, 15 mi total\
+ nNote: Easy runs plus strides (relaxed\, 20 s). Check urine color\, latera
+ l foot\, low back (<=2/10). Saturday run paused while legs recover (streng
+ th only).
 END:VEVENT
 BEGIN:VEVENT
 UID:w2-mon-strength@training.stulberger.com
@@ -144,7 +148,7 @@ DESCRIPTION:Week 2. Specifics set by your trainer.
 END:VEVENT
 BEGIN:VEVENT
 UID:w2-tue-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 TRANSP:TRANSPARENT
@@ -153,16 +157,17 @@ DESCRIPTION:SubT: 1.5 WU\, 3x4' sub-threshold\, 1' jog\, 1 CD\nPurpose of w
  eek: Two sub-threshold sessions (Tue and Thu\, both done) to reintroduce c
  ontrolled quality at heart rate 160 or lower.\nPhase: Recover from the NYC
   Marathon DNF and\, on your doctor's advice\, ramp up very slowly through 
- December\, with long runs capped at 9 miles until 2027. Weeks 3-6 are a fo
- cused 10K build (threshold\, sub-threshold and race-pace work) for the Boc
- a 10K on Dec 27. Reassess in January.\nPace: Reps 8:10-8:30/mi\, HR <=160\
- ; WU/CD easy 9:40-10:30\nShoe: Clifton Pro\nWeek 2\, 1 Recovery & slow ram
- p\, 16 mi total\nNote: Slow ramp with sub-threshold on Tue and Thu (both d
- one). Long runs capped at 9 miles until 2027. Saturday run paused.
+ December\, with long runs capped at 9 miles until 2027. Weeks 3-5 were a f
+ ocused 10K-style block; the planned Boca 10K on Dec 27 was dropped. Weeks 
+ 6-7 are a lighter heat-adaptation stretch in Boca. Reassess in January.\nP
+ ace: Reps 8:10-8:30/mi\, HR <=160\; WU/CD easy 9:40-10:30\nShoe: Clifton P
+ ro\nWeek 2\, 1 Recovery & slow ramp\, 16 mi total\nNote: Slow ramp with su
+ b-threshold on Tue and Thu (both done). Long runs capped at 9 miles until 
+ 2027. Saturday run paused.
 END:VEVENT
 BEGIN:VEVENT
 UID:w2-wed-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 TRANSP:TRANSPARENT
@@ -171,16 +176,16 @@ DESCRIPTION:Easy 3 mi\nPurpose of week: Two sub-threshold sessions (Tue and
   Thu\, both done) to reintroduce controlled quality at heart rate 160 or l
  ower.\nPhase: Recover from the NYC Marathon DNF and\, on your doctor's adv
  ice\, ramp up very slowly through December\, with long runs capped at 9 mi
- les until 2027. Weeks 3-6 are a focused 10K build (threshold\, sub-thresho
- ld and race-pace work) for the Boca 10K on Dec 27. Reassess in January.\nP
- ace: Easy 9:40-10:30/mi\, HR <=150\nShoe: Clifton Pro\nWeek 2\, 1 Recovery
-  & slow ramp\, 16 mi total\nNote: Slow ramp with sub-threshold on Tue and 
- Thu (both done). Long runs capped at 9 miles until 2027. Saturday run paus
- ed.
+ les until 2027. Weeks 3-5 were a focused 10K-style block; the planned Boca
+  10K on Dec 27 was dropped. Weeks 6-7 are a lighter heat-adaptation stretc
+ h in Boca. Reassess in January.\nPace: Easy 9:40-10:30/mi\, HR <=150\nShoe
+ : Clifton Pro\nWeek 2\, 1 Recovery & slow ramp\, 16 mi total\nNote: Slow r
+ amp with sub-threshold on Tue and Thu (both done). Long runs capped at 9 m
+ iles until 2027. Saturday run paused.
 END:VEVENT
 BEGIN:VEVENT
 UID:w2-thu-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 TRANSP:TRANSPARENT
@@ -190,12 +195,12 @@ DESCRIPTION:SubT: ~4 mi on the treadmill at sub-threshold effort (done Nov
   to reintroduce controlled quality at heart rate 160 or lower.\nPhase: Rec
  over from the NYC Marathon DNF and\, on your doctor's advice\, ramp up ver
  y slowly through December\, with long runs capped at 9 miles until 2027. W
- eeks 3-6 are a focused 10K build (threshold\, sub-threshold and race-pace 
- work) for the Boca 10K on Dec 27. Reassess in January.\nPace: Reps 8:10-8:
- 30/mi\, HR <=160\; WU/CD easy 9:40-10:30\nShoe: Clifton Pro\nWeek 2\, 1 Re
- covery & slow ramp\, 16 mi total\nNote: Slow ramp with sub-threshold on Tu
- e and Thu (both done). Long runs capped at 9 miles until 2027. Saturday ru
- n paused.
+ eeks 3-5 were a focused 10K-style block; the planned Boca 10K on Dec 27 wa
+ s dropped. Weeks 6-7 are a lighter heat-adaptation stretch in Boca. Reasse
+ ss in January.\nPace: Reps 8:10-8:30/mi\, HR <=160\; WU/CD easy 9:40-10:30
+ \nShoe: Clifton Pro\nWeek 2\, 1 Recovery & slow ramp\, 16 mi total\nNote: 
+ Slow ramp with sub-threshold on Tue and Thu (both done). Long runs capped 
+ at 9 miles until 2027. Saturday run paused.
 END:VEVENT
 BEGIN:VEVENT
 UID:w2-sat-run@training.stulberger.com
@@ -208,7 +213,7 @@ DESCRIPTION:Week 2
 END:VEVENT
 BEGIN:VEVENT
 UID:w2-sun-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 TRANSP:TRANSPARENT
@@ -217,12 +222,12 @@ DESCRIPTION:Easy 5 mi\nPurpose of week: Two sub-threshold sessions (Tue and
   Thu\, both done) to reintroduce controlled quality at heart rate 160 or l
  ower.\nPhase: Recover from the NYC Marathon DNF and\, on your doctor's adv
  ice\, ramp up very slowly through December\, with long runs capped at 9 mi
- les until 2027. Weeks 3-6 are a focused 10K build (threshold\, sub-thresho
- ld and race-pace work) for the Boca 10K on Dec 27. Reassess in January.\nP
- ace: Easy 9:40-10:30/mi\, HR <=150\nShoe: Clifton Pro\nWeek 2\, 1 Recovery
-  & slow ramp\, 16 mi total\nNote: Slow ramp with sub-threshold on Tue and 
- Thu (both done). Long runs capped at 9 miles until 2027. Saturday run paus
- ed.
+ les until 2027. Weeks 3-5 were a focused 10K-style block; the planned Boca
+  10K on Dec 27 was dropped. Weeks 6-7 are a lighter heat-adaptation stretc
+ h in Boca. Reassess in January.\nPace: Easy 9:40-10:30/mi\, HR <=150\nShoe
+ : Clifton Pro\nWeek 2\, 1 Recovery & slow ramp\, 16 mi total\nNote: Slow r
+ amp with sub-threshold on Tue and Thu (both done). Long runs capped at 9 m
+ iles until 2027. Saturday run paused.
 END:VEVENT
 BEGIN:VEVENT
 UID:w3-mon-strength@training.stulberger.com
@@ -253,7 +258,7 @@ DESCRIPTION:Week 3. Specifics set by your trainer.
 END:VEVENT
 BEGIN:VEVENT
 UID:w3-tue-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 TRANSP:TRANSPARENT
@@ -262,17 +267,17 @@ DESCRIPTION:LT: 1.5 WU\, 2x8' @ LT\, 2' jog\, 1 CD\nPurpose of week: 10K bu
  ild\, threshold week: a first LT session (2x8') plus sub-threshold Thursda
  y raise the engine that 10K pace sits on.\nPhase: Recover from the NYC Mar
  athon DNF and\, on your doctor's advice\, ramp up very slowly through Dece
- mber\, with long runs capped at 9 miles until 2027. Weeks 3-6 are a focuse
- d 10K build (threshold\, sub-threshold and race-pace work) for the Boca 10
- K on Dec 27. Reassess in January.\nPace: LT ~7:50/mi (HR ~162-166)\; WU/CD
-  easy 9:40-10:30\nShoe: Mach X 3\nWeek 3\, 1 Recovery & slow ramp\, 18.5 m
- i total\nNote: 10K build\, threshold week: LT Tuesday (HR 162-166)\, sub-t
- hreshold Thursday. Everything else easy. Skip the Thursday session if Tues
- day leaves you flat.
+ mber\, with long runs capped at 9 miles until 2027. Weeks 3-5 were a focus
+ ed 10K-style block; the planned Boca 10K on Dec 27 was dropped. Weeks 6-7 
+ are a lighter heat-adaptation stretch in Boca. Reassess in January.\nPace:
+  LT ~7:50/mi (HR ~162-166)\; WU/CD easy 9:40-10:30\nShoe: Mach X 3\nWeek 3
+ \, 1 Recovery & slow ramp\, 18.5 mi total\nNote: 10K build\, threshold wee
+ k: LT Tuesday (HR 162-166)\, sub-threshold Thursday. Everything else easy.
+  Skip the Thursday session if Tuesday leaves you flat.
 END:VEVENT
 BEGIN:VEVENT
 UID:w3-wed-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 TRANSP:TRANSPARENT
@@ -281,16 +286,17 @@ DESCRIPTION:Easy 3.5 mi\nPurpose of week: 10K build\, threshold week: a fir
  st LT session (2x8') plus sub-threshold Thursday raise the engine that 10K
   pace sits on.\nPhase: Recover from the NYC Marathon DNF and\, on your doc
  tor's advice\, ramp up very slowly through December\, with long runs cappe
- d at 9 miles until 2027. Weeks 3-6 are a focused 10K build (threshold\, su
- b-threshold and race-pace work) for the Boca 10K on Dec 27. Reassess in Ja
- nuary.\nPace: Easy 9:40-10:30/mi\, HR <=150\nShoe: Clifton Pro\nWeek 3\, 1
-  Recovery & slow ramp\, 18.5 mi total\nNote: 10K build\, threshold week: L
- T Tuesday (HR 162-166)\, sub-threshold Thursday. Everything else easy. Ski
- p the Thursday session if Tuesday leaves you flat.
+ d at 9 miles until 2027. Weeks 3-5 were a focused 10K-style block; the pla
+ nned Boca 10K on Dec 27 was dropped. Weeks 6-7 are a lighter heat-adaptati
+ on stretch in Boca. Reassess in January.\nPace: Easy 9:40-10:30/mi\, HR <=
+ 150\nShoe: Clifton Pro\nWeek 3\, 1 Recovery & slow ramp\, 18.5 mi total\nN
+ ote: 10K build\, threshold week: LT Tuesday (HR 162-166)\, sub-threshold T
+ hursday. Everything else easy. Skip the Thursday session if Tuesday leaves
+  you flat.
 END:VEVENT
 BEGIN:VEVENT
 UID:w3-thu-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 TRANSP:TRANSPARENT
@@ -299,13 +305,13 @@ DESCRIPTION:SubT: 1.5 WU\, 4x4' sub-threshold\, 1' jog\, 1 CD\nPurpose of w
  eek: 10K build\, threshold week: a first LT session (2x8') plus sub-thresh
  old Thursday raise the engine that 10K pace sits on.\nPhase: Recover from 
  the NYC Marathon DNF and\, on your doctor's advice\, ramp up very slowly t
- hrough December\, with long runs capped at 9 miles until 2027. Weeks 3-6 a
- re a focused 10K build (threshold\, sub-threshold and race-pace work) for 
- the Boca 10K on Dec 27. Reassess in January.\nPace: Reps 8:10-8:30/mi\, HR
-  <=160\; WU/CD easy 9:40-10:30\nShoe: Clifton Pro\nWeek 3\, 1 Recovery & s
- low ramp\, 18.5 mi total\nNote: 10K build\, threshold week: LT Tuesday (HR
-  162-166)\, sub-threshold Thursday. Everything else easy. Skip the Thursda
- y session if Tuesday leaves you flat.
+ hrough December\, with long runs capped at 9 miles until 2027. Weeks 3-5 w
+ ere a focused 10K-style block; the planned Boca 10K on Dec 27 was dropped.
+  Weeks 6-7 are a lighter heat-adaptation stretch in Boca. Reassess in Janu
+ ary.\nPace: Reps 8:10-8:30/mi\, HR <=160\; WU/CD easy 9:40-10:30\nShoe: Cl
+ ifton Pro\nWeek 3\, 1 Recovery & slow ramp\, 18.5 mi total\nNote: 10K buil
+ d\, threshold week: LT Tuesday (HR 162-166)\, sub-threshold Thursday. Ever
+ ything else easy. Skip the Thursday session if Tuesday leaves you flat.
 END:VEVENT
 BEGIN:VEVENT
 UID:w3-sat-run@training.stulberger.com
@@ -318,7 +324,7 @@ DESCRIPTION:Week 3
 END:VEVENT
 BEGIN:VEVENT
 UID:w3-sun-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 TRANSP:TRANSPARENT
@@ -327,12 +333,13 @@ DESCRIPTION:Easy 5.5 mi\nPurpose of week: 10K build\, threshold week: a fir
  st LT session (2x8') plus sub-threshold Thursday raise the engine that 10K
   pace sits on.\nPhase: Recover from the NYC Marathon DNF and\, on your doc
  tor's advice\, ramp up very slowly through December\, with long runs cappe
- d at 9 miles until 2027. Weeks 3-6 are a focused 10K build (threshold\, su
- b-threshold and race-pace work) for the Boca 10K on Dec 27. Reassess in Ja
- nuary.\nPace: Easy 9:40-10:30/mi\, HR <=150\nShoe: Clifton Pro\nWeek 3\, 1
-  Recovery & slow ramp\, 18.5 mi total\nNote: 10K build\, threshold week: L
- T Tuesday (HR 162-166)\, sub-threshold Thursday. Everything else easy. Ski
- p the Thursday session if Tuesday leaves you flat.
+ d at 9 miles until 2027. Weeks 3-5 were a focused 10K-style block; the pla
+ nned Boca 10K on Dec 27 was dropped. Weeks 6-7 are a lighter heat-adaptati
+ on stretch in Boca. Reassess in January.\nPace: Easy 9:40-10:30/mi\, HR <=
+ 150\nShoe: Clifton Pro\nWeek 3\, 1 Recovery & slow ramp\, 18.5 mi total\nN
+ ote: 10K build\, threshold week: LT Tuesday (HR 162-166)\, sub-threshold T
+ hursday. Everything else easy. Skip the Thursday session if Tuesday leaves
+  you flat.
 END:VEVENT
 BEGIN:VEVENT
 UID:w4-mon-strength@training.stulberger.com
@@ -363,7 +370,7 @@ DESCRIPTION:Week 4. Specifics set by your trainer.
 END:VEVENT
 BEGIN:VEVENT
 UID:w4-tue-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 TRANSP:TRANSPARENT
@@ -373,16 +380,16 @@ DESCRIPTION:10K: 1.5 WU\, 3x1 mi @ 10K pace\, 2' jog\, 1 CD\nPurpose of wee
   learn the effort\, plus a longer sub-threshold session.\nPhase: Recover f
  rom the NYC Marathon DNF and\, on your doctor's advice\, ramp up very slow
  ly through December\, with long runs capped at 9 miles until 2027. Weeks 3
- -6 are a focused 10K build (threshold\, sub-threshold and race-pace work) 
- for the Boca 10K on Dec 27. Reassess in January.\nPace: Reps at 10K pace ~
- 8:00/mi (not faster)\; WU/CD easy 9:40-10:30\nShoe: Mach 7\nWeek 4\, 1 Rec
- overy & slow ramp\, 20 mi total\nNote: 10K build\, race-pace week: first p
- ractice at goal pace. Hold 8:00\, not faster. Sub-threshold Thursday stays
-  controlled (HR 160 or lower).
+ -5 were a focused 10K-style block; the planned Boca 10K on Dec 27 was drop
+ ped. Weeks 6-7 are a lighter heat-adaptation stretch in Boca. Reassess in 
+ January.\nPace: Reps at 10K pace ~8:00/mi (not faster)\; WU/CD easy 9:40-1
+ 0:30\nShoe: Mach 7\nWeek 4\, 1 Recovery & slow ramp\, 20 mi total\nNote: 1
+ 0K build\, race-pace week: first practice at goal pace. Hold 8:00\, not fa
+ ster. Sub-threshold Thursday stays controlled (HR 160 or lower).
 END:VEVENT
 BEGIN:VEVENT
 UID:w4-wed-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 TRANSP:TRANSPARENT
@@ -391,16 +398,16 @@ DESCRIPTION:Easy 3.5 mi\nPurpose of week: 10K build\, race-pace week: first
   3x1 mile at goal pace (about 8:00) to learn the effort\, plus a longer su
  b-threshold session.\nPhase: Recover from the NYC Marathon DNF and\, on yo
  ur doctor's advice\, ramp up very slowly through December\, with long runs
-  capped at 9 miles until 2027. Weeks 3-6 are a focused 10K build (threshol
- d\, sub-threshold and race-pace work) for the Boca 10K on Dec 27. Reassess
-  in January.\nPace: Easy 9:40-10:30/mi\, HR <=150\nShoe: Clifton Pro\nWeek
-  4\, 1 Recovery & slow ramp\, 20 mi total\nNote: 10K build\, race-pace wee
- k: first practice at goal pace. Hold 8:00\, not faster. Sub-threshold Thur
- sday stays controlled (HR 160 or lower).
+  capped at 9 miles until 2027. Weeks 3-5 were a focused 10K-style block; t
+ he planned Boca 10K on Dec 27 was dropped. Weeks 6-7 are a lighter heat-ad
+ aptation stretch in Boca. Reassess in January.\nPace: Easy 9:40-10:30/mi\,
+  HR <=150\nShoe: Clifton Pro\nWeek 4\, 1 Recovery & slow ramp\, 20 mi tota
+ l\nNote: 10K build\, race-pace week: first practice at goal pace. Hold 8:0
+ 0\, not faster. Sub-threshold Thursday stays controlled (HR 160 or lower).
 END:VEVENT
 BEGIN:VEVENT
 UID:w4-thu-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
@@ -410,12 +417,12 @@ DESCRIPTION:SubT: 1.5 WU\, 4x5' sub-threshold\, 1' jog\, 1 CD\nPurpose of w
  to learn the effort\, plus a longer sub-threshold session.\nPhase: Recover
   from the NYC Marathon DNF and\, on your doctor's advice\, ramp up very sl
  owly through December\, with long runs capped at 9 miles until 2027. Weeks
-  3-6 are a focused 10K build (threshold\, sub-threshold and race-pace work
- ) for the Boca 10K on Dec 27. Reassess in January.\nPace: Reps 8:10-8:30/m
- i\, HR <=160\; WU/CD easy 9:40-10:30\nShoe: Mach 7\nWeek 4\, 1 Recovery & 
- slow ramp\, 20 mi total\nNote: 10K build\, race-pace week: first practice 
- at goal pace. Hold 8:00\, not faster. Sub-threshold Thursday stays control
- led (HR 160 or lower).
+  3-5 were a focused 10K-style block; the planned Boca 10K on Dec 27 was dr
+ opped. Weeks 6-7 are a lighter heat-adaptation stretch in Boca. Reassess i
+ n January.\nPace: Reps 8:10-8:30/mi\, HR <=160\; WU/CD easy 9:40-10:30\nSh
+ oe: Mach 7\nWeek 4\, 1 Recovery & slow ramp\, 20 mi total\nNote: 10K build
+ \, race-pace week: first practice at goal pace. Hold 8:00\, not faster. Su
+ b-threshold Thursday stays controlled (HR 160 or lower).
 END:VEVENT
 BEGIN:VEVENT
 UID:w4-sat-run@training.stulberger.com
@@ -428,7 +435,7 @@ DESCRIPTION:Week 4
 END:VEVENT
 BEGIN:VEVENT
 UID:w4-sun-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 TRANSP:TRANSPARENT
@@ -437,12 +444,12 @@ DESCRIPTION:Easy 5.5 mi\nPurpose of week: 10K build\, race-pace week: first
   3x1 mile at goal pace (about 8:00) to learn the effort\, plus a longer su
  b-threshold session.\nPhase: Recover from the NYC Marathon DNF and\, on yo
  ur doctor's advice\, ramp up very slowly through December\, with long runs
-  capped at 9 miles until 2027. Weeks 3-6 are a focused 10K build (threshol
- d\, sub-threshold and race-pace work) for the Boca 10K on Dec 27. Reassess
-  in January.\nPace: Easy 9:40-10:30/mi\, HR <=150\nShoe: Clifton Pro\nWeek
-  4\, 1 Recovery & slow ramp\, 20 mi total\nNote: 10K build\, race-pace wee
- k: first practice at goal pace. Hold 8:00\, not faster. Sub-threshold Thur
- sday stays controlled (HR 160 or lower).
+  capped at 9 miles until 2027. Weeks 3-5 were a focused 10K-style block; t
+ he planned Boca 10K on Dec 27 was dropped. Weeks 6-7 are a lighter heat-ad
+ aptation stretch in Boca. Reassess in January.\nPace: Easy 9:40-10:30/mi\,
+  HR <=150\nShoe: Clifton Pro\nWeek 4\, 1 Recovery & slow ramp\, 20 mi tota
+ l\nNote: 10K build\, race-pace week: first practice at goal pace. Hold 8:0
+ 0\, not faster. Sub-threshold Thursday stays controlled (HR 160 or lower).
 END:VEVENT
 BEGIN:VEVENT
 UID:w5-mon-strength@training.stulberger.com
@@ -473,7 +480,7 @@ DESCRIPTION:Week 5. Specifics set by your trainer.
 END:VEVENT
 BEGIN:VEVENT
 UID:w5-tue-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 TRANSP:TRANSPARENT
@@ -482,17 +489,17 @@ DESCRIPTION:LT: 1.5 WU\, 2x10' @ LT\, 2' jog\, 1 CD\nPurpose of week: 10K b
  uild\, peak week: 2x10' at threshold and 5x800 at race pace. This is the l
  ast big stimulus before the race.\nPhase: Recover from the NYC Marathon DN
  F and\, on your doctor's advice\, ramp up very slowly through December\, w
- ith long runs capped at 9 miles until 2027. Weeks 3-6 are a focused 10K bu
- ild (threshold\, sub-threshold and race-pace work) for the Boca 10K on Dec
-  27. Reassess in January.\nPace: LT ~7:50/mi (HR ~162-166)\; WU/CD easy 9:
- 40-10:30\nShoe: Mach X 3\nWeek 5\, 1 Recovery & slow ramp\, 21 mi total\nN
- ote: 10K build\, peak week: biggest threshold session Tuesday\, 800s at ra
- ce pace Thursday. If HR runs high at 8:00 on Thursday\, the race goal is 8
- :05\, not 7:50.
+ ith long runs capped at 9 miles until 2027. Weeks 3-5 were a focused 10K-s
+ tyle block; the planned Boca 10K on Dec 27 was dropped. Weeks 6-7 are a li
+ ghter heat-adaptation stretch in Boca. Reassess in January.\nPace: LT ~7:5
+ 0/mi (HR ~162-166)\; WU/CD easy 9:40-10:30\nShoe: Mach X 3\nWeek 5\, 1 Rec
+ overy & slow ramp\, 21 mi total\nNote: 10K build\, peak week: biggest thre
+ shold session Tuesday\, 800s at race pace Thursday. If HR runs high at 8:0
+ 0 on Thursday\, the race goal is 8:05\, not 7:50.
 END:VEVENT
 BEGIN:VEVENT
 UID:w5-wed-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 TRANSP:TRANSPARENT
@@ -501,16 +508,17 @@ DESCRIPTION:Easy 3.5 mi\nPurpose of week: 10K build\, peak week: 2x10' at t
  hreshold and 5x800 at race pace. This is the last big stimulus before the 
  race.\nPhase: Recover from the NYC Marathon DNF and\, on your doctor's adv
  ice\, ramp up very slowly through December\, with long runs capped at 9 mi
- les until 2027. Weeks 3-6 are a focused 10K build (threshold\, sub-thresho
- ld and race-pace work) for the Boca 10K on Dec 27. Reassess in January.\nP
- ace: Easy 9:40-10:30/mi\, HR <=150\nShoe: Clifton Pro\nWeek 5\, 1 Recovery
-  & slow ramp\, 21 mi total\nNote: 10K build\, peak week: biggest threshold
-  session Tuesday\, 800s at race pace Thursday. If HR runs high at 8:00 on 
- Thursday\, the race goal is 8:05\, not 7:50.
+ les until 2027. Weeks 3-5 were a focused 10K-style block; the planned Boca
+  10K on Dec 27 was dropped. Weeks 6-7 are a lighter heat-adaptation stretc
+ h in Boca. Reassess in January.\nPace: Easy 9:40-10:30/mi\, HR <=150\nShoe
+ : Clifton Pro\nWeek 5\, 1 Recovery & slow ramp\, 21 mi total\nNote: 10K bu
+ ild\, peak week: biggest threshold session Tuesday\, 800s at race pace Thu
+ rsday. If HR runs high at 8:00 on Thursday\, the race goal is 8:05\, not 7
+ :50.
 END:VEVENT
 BEGIN:VEVENT
 UID:w5-thu-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 TRANSP:TRANSPARENT
@@ -519,13 +527,14 @@ DESCRIPTION:10K: 1.5 WU\, 5x800 m @ 10K pace\, 400 m jog\, 1 CD\nPurpose of
   week: 10K build\, peak week: 2x10' at threshold and 5x800 at race pace. T
  his is the last big stimulus before the race.\nPhase: Recover from the NYC
   Marathon DNF and\, on your doctor's advice\, ramp up very slowly through 
- December\, with long runs capped at 9 miles until 2027. Weeks 3-6 are a fo
- cused 10K build (threshold\, sub-threshold and race-pace work) for the Boc
- a 10K on Dec 27. Reassess in January.\nPace: Reps at 10K pace ~8:00/mi (no
- t faster)\; WU/CD easy 9:40-10:30\nShoe: Endorphin Speed 6\nWeek 5\, 1 Rec
- overy & slow ramp\, 21 mi total\nNote: 10K build\, peak week: biggest thre
- shold session Tuesday\, 800s at race pace Thursday. If HR runs high at 8:0
- 0 on Thursday\, the race goal is 8:05\, not 7:50.
+ December\, with long runs capped at 9 miles until 2027. Weeks 3-5 were a f
+ ocused 10K-style block; the planned Boca 10K on Dec 27 was dropped. Weeks 
+ 6-7 are a lighter heat-adaptation stretch in Boca. Reassess in January.\nP
+ ace: Reps at 10K pace ~8:00/mi (not faster)\; WU/CD easy 9:40-10:30\nShoe:
+  Endorphin Speed 6\nWeek 5\, 1 Recovery & slow ramp\, 21 mi total\nNote: 1
+ 0K build\, peak week: biggest threshold session Tuesday\, 800s at race pac
+ e Thursday. If HR runs high at 8:00 on Thursday\, the race goal is 8:05\, 
+ not 7:50.
 END:VEVENT
 BEGIN:VEVENT
 UID:w5-sat-run@training.stulberger.com
@@ -538,7 +547,7 @@ DESCRIPTION:Week 5
 END:VEVENT
 BEGIN:VEVENT
 UID:w5-sun-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
@@ -547,12 +556,13 @@ DESCRIPTION:Easy 6 mi\nPurpose of week: 10K build\, peak week: 2x10' at thr
  eshold and 5x800 at race pace. This is the last big stimulus before the ra
  ce.\nPhase: Recover from the NYC Marathon DNF and\, on your doctor's advic
  e\, ramp up very slowly through December\, with long runs capped at 9 mile
- s until 2027. Weeks 3-6 are a focused 10K build (threshold\, sub-threshold
-  and race-pace work) for the Boca 10K on Dec 27. Reassess in January.\nPac
- e: Easy 9:40-10:30/mi\, HR <=150\nShoe: Clifton Pro\nWeek 5\, 1 Recovery &
-  slow ramp\, 21 mi total\nNote: 10K build\, peak week: biggest threshold s
- ession Tuesday\, 800s at race pace Thursday. If HR runs high at 8:00 on Th
- ursday\, the race goal is 8:05\, not 7:50.
+ s until 2027. Weeks 3-5 were a focused 10K-style block; the planned Boca 1
+ 0K on Dec 27 was dropped. Weeks 6-7 are a lighter heat-adaptation stretch 
+ in Boca. Reassess in January.\nPace: Easy 9:40-10:30/mi\, HR <=150\nShoe: 
+ Clifton Pro\nWeek 5\, 1 Recovery & slow ramp\, 21 mi total\nNote: 10K buil
+ d\, peak week: biggest threshold session Tuesday\, 800s at race pace Thurs
+ day. If HR runs high at 8:00 on Thursday\, the race goal is 8:05\, not 7:5
+ 0.
 END:VEVENT
 BEGIN:VEVENT
 UID:w6-mon-strength@training.stulberger.com
@@ -583,64 +593,68 @@ DESCRIPTION:Week 6. Specifics set by your trainer.
 END:VEVENT
 BEGIN:VEVENT
 UID:w6-tue-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 TRANSP:TRANSPARENT
-SUMMARY:Run 5 mi: 10K-pace intervals
-DESCRIPTION:10K: 1.5 WU\, 3x800 m @ 10K pace\, 400 m jog\, 1 CD\nPurpose of
-  week: Race week: short race-pace reps keep you sharp while volume stays l
- ow\, then the Boca 10K (goal about 8:00/mi) as a controlled-hard check on 
- the path to a 3:45 marathon.\nPhase: Recover from the NYC Marathon DNF and
- \, on your doctor's advice\, ramp up very slowly through December\, with l
- ong runs capped at 9 miles until 2027. Weeks 3-6 are a focused 10K build (
- threshold\, sub-threshold and race-pace work) for the Boca 10K on Dec 27. 
- Reassess in January.\nPace: Reps at 10K pace ~8:00/mi (not faster)\; WU/CD
-  easy 9:40-10:30\nShoe: Mach 7\nWeek 6\, 1 Recovery & slow ramp\, 19.2 mi 
- total\nNote: Race week: short race-pace reps Tuesday\, easy Wed/Thu with s
- trides\, Boca 10K Sunday. Start no faster than 8:05\, settle near 8:00\, f
- inish strong only if HR and legs allow. Holiday week: shorten rather than 
- add.
+SUMMARY:Run 4 mi: Easy run
+DESCRIPTION:Easy 4 mi (first Boca run: by HR\, early morning)\nPurpose of w
+ eek: Boca heat week (the Boca 10K was dropped): easy running by heart rate
+  while you adapt to the heat\, one sub-threshold session Thursday by effor
+ t (cut a rep if it is hot or you feel flat)\, and an easy Sunday. Volume d
+ rops from last week on purpose.\nPhase: Recover from the NYC Marathon DNF 
+ and\, on your doctor's advice\, ramp up very slowly through December\, wit
+ h long runs capped at 9 miles until 2027. Weeks 3-5 were a focused 10K-sty
+ le block; the planned Boca 10K on Dec 27 was dropped. Weeks 6-7 are a ligh
+ ter heat-adaptation stretch in Boca. Reassess in January.\nPace: Easy 9:40
+ -10:30/mi\, HR <=150 (heat: expect slower\; run by HR)\nShoe: Clifton Pro\
+ nWeek 6\, 1 Recovery & slow ramp\, 18 mi total\nNote: Boca heat week (Boca
+  10K dropped). First runs in the heat: easy\, by HR\, early morning. Thurs
+ day sub-threshold by effort\; cut reps if hot or flat. Holiday week: short
+ en rather than add.
 END:VEVENT
 BEGIN:VEVENT
 UID:w6-wed-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 TRANSP:TRANSPARENT
 SUMMARY:Run 3.5 mi: Easy run
-DESCRIPTION:Easy 3.5 mi\nPurpose of week: Race week: short race-pace reps k
- eep you sharp while volume stays low\, then the Boca 10K (goal about 8:00/
- mi) as a controlled-hard check on the path to a 3:45 marathon.\nPhase: Rec
- over from the NYC Marathon DNF and\, on your doctor's advice\, ramp up ver
- y slowly through December\, with long runs capped at 9 miles until 2027. W
- eeks 3-6 are a focused 10K build (threshold\, sub-threshold and race-pace 
- work) for the Boca 10K on Dec 27. Reassess in January.\nPace: Easy 9:40-10
- :30/mi\, HR <=150\nShoe: Clifton Pro\nWeek 6\, 1 Recovery & slow ramp\, 19
- .2 mi total\nNote: Race week: short race-pace reps Tuesday\, easy Wed/Thu 
- with strides\, Boca 10K Sunday. Start no faster than 8:05\, settle near 8:
- 00\, finish strong only if HR and legs allow. Holiday week: shorten rather
-  than add.
+DESCRIPTION:Easy 3.5 mi\nPurpose of week: Boca heat week (the Boca 10K was 
+ dropped): easy running by heart rate while you adapt to the heat\, one sub
+ -threshold session Thursday by effort (cut a rep if it is hot or you feel 
+ flat)\, and an easy Sunday. Volume drops from last week on purpose.\nPhase
+ : Recover from the NYC Marathon DNF and\, on your doctor's advice\, ramp u
+ p very slowly through December\, with long runs capped at 9 miles until 20
+ 27. Weeks 3-5 were a focused 10K-style block; the planned Boca 10K on Dec 
+ 27 was dropped. Weeks 6-7 are a lighter heat-adaptation stretch in Boca. R
+ eassess in January.\nPace: Easy 9:40-10:30/mi\, HR <=150\nShoe: Clifton Pr
+ o\nWeek 6\, 1 Recovery & slow ramp\, 18 mi total\nNote: Boca heat week (Bo
+ ca 10K dropped). First runs in the heat: easy\, by HR\, early morning. Thu
+ rsday sub-threshold by effort\; cut reps if hot or flat. Holiday week: sho
+ rten rather than add.
 END:VEVENT
 BEGIN:VEVENT
 UID:w6-thu-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 TRANSP:TRANSPARENT
-SUMMARY:Run 3 mi: Easy run + strides
-DESCRIPTION:Easy 3 mi + 4x20s strides\nPurpose of week: Race week: short ra
- ce-pace reps keep you sharp while volume stays low\, then the Boca 10K (go
- al about 8:00/mi) as a controlled-hard check on the path to a 3:45 maratho
- n.\nPhase: Recover from the NYC Marathon DNF and\, on your doctor's advice
- \, ramp up very slowly through December\, with long runs capped at 9 miles
-  until 2027. Weeks 3-6 are a focused 10K build (threshold\, sub-threshold 
- and race-pace work) for the Boca 10K on Dec 27. Reassess in January.\nPace
- : Easy 9:40-10:30\; strides ~7:20 (20s)\nShoe: Mach 7\nWeek 6\, 1 Recovery
-  & slow ramp\, 19.2 mi total\nNote: Race week: short race-pace reps Tuesda
- y\, easy Wed/Thu with strides\, Boca 10K Sunday. Start no faster than 8:05
- \, settle near 8:00\, finish strong only if HR and legs allow. Holiday wee
- k: shorten rather than add.
+SUMMARY:Run 4.5 mi: Sub-threshold
+DESCRIPTION:SubT: 1.5 WU\, 4x4' sub-threshold\, 1' jog\, 1 CD\nPurpose of w
+ eek: Boca heat week (the Boca 10K was dropped): easy running by heart rate
+  while you adapt to the heat\, one sub-threshold session Thursday by effor
+ t (cut a rep if it is hot or you feel flat)\, and an easy Sunday. Volume d
+ rops from last week on purpose.\nPhase: Recover from the NYC Marathon DNF 
+ and\, on your doctor's advice\, ramp up very slowly through December\, wit
+ h long runs capped at 9 miles until 2027. Weeks 3-5 were a focused 10K-sty
+ le block; the planned Boca 10K on Dec 27 was dropped. Weeks 6-7 are a ligh
+ ter heat-adaptation stretch in Boca. Reassess in January.\nPace: Reps 8:10
+ -8:30/mi\, HR <=160\; WU/CD easy 9:40-10:30\nShoe: Mach 7\nWeek 6\, 1 Reco
+ very & slow ramp\, 18 mi total\nNote: Boca heat week (Boca 10K dropped). F
+ irst runs in the heat: easy\, by HR\, early morning. Thursday sub-threshol
+ d by effort\; cut reps if hot or flat. Holiday week: shorten rather than a
+ dd.
 END:VEVENT
 BEGIN:VEVENT
 UID:w6-sat-run@training.stulberger.com
@@ -653,25 +667,24 @@ DESCRIPTION:Week 6
 END:VEVENT
 BEGIN:VEVENT
 UID:w6-sun-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 TRANSP:TRANSPARENT
-SUMMARY:RACE: Boca 10K (6.2 mi)\, 1 WU\, goal ~8:00/mi (about 49-50 min)\, 
- 0.5 CD
-DESCRIPTION:RACE: Boca 10K (6.2 mi)\, 1 WU\, goal ~8:00/mi (about 49-50 min
- )\, 0.5 CD\nPurpose of week: Race week: short race-pace reps keep you shar
- p while volume stays low\, then the Boca 10K (goal about 8:00/mi) as a con
- trolled-hard check on the path to a 3:45 marathon.\nPhase: Recover from th
- e NYC Marathon DNF and\, on your doctor's advice\, ramp up very slowly thr
- ough December\, with long runs capped at 9 miles until 2027. Weeks 3-6 are
-  a focused 10K build (threshold\, sub-threshold and race-pace work) for th
- e Boca 10K on Dec 27. Reassess in January.\nPace: Goal ~8:00/mi (49-50 min
- )\; first 2 mi no faster than 8:05\nShoe: Rocket X3\nWeek 6\, 1 Recovery &
-  slow ramp\, 19.2 mi total\nNote: Race week: short race-pace reps Tuesday\
- , easy Wed/Thu with strides\, Boca 10K Sunday. Start no faster than 8:05\,
-  settle near 8:00\, finish strong only if HR and legs allow. Holiday week:
-  shorten rather than add.
+SUMMARY:Run 6 mi: Easy run
+DESCRIPTION:Easy 6 mi\nPurpose of week: Boca heat week (the Boca 10K was dr
+ opped): easy running by heart rate while you adapt to the heat\, one sub-t
+ hreshold session Thursday by effort (cut a rep if it is hot or you feel fl
+ at)\, and an easy Sunday. Volume drops from last week on purpose.\nPhase: 
+ Recover from the NYC Marathon DNF and\, on your doctor's advice\, ramp up 
+ very slowly through December\, with long runs capped at 9 miles until 2027
+ . Weeks 3-5 were a focused 10K-style block; the planned Boca 10K on Dec 27
+  was dropped. Weeks 6-7 are a lighter heat-adaptation stretch in Boca. Rea
+ ssess in January.\nPace: Easy 9:40-10:30/mi\, HR <=150 (heat: run by HR)\n
+ Shoe: Clifton Pro\nWeek 6\, 1 Recovery & slow ramp\, 18 mi total\nNote: Bo
+ ca heat week (Boca 10K dropped). First runs in the heat: easy\, by HR\, ea
+ rly morning. Thursday sub-threshold by effort\; cut reps if hot or flat. H
+ oliday week: shorten rather than add.
 END:VEVENT
 BEGIN:VEVENT
 UID:w7-mon-strength@training.stulberger.com
@@ -702,58 +715,61 @@ DESCRIPTION:Week 7. Specifics set by your trainer.
 END:VEVENT
 BEGIN:VEVENT
 UID:w7-tue-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 TRANSP:TRANSPARENT
 SUMMARY:Run 4 mi: Easy run
-DESCRIPTION:Easy 4 mi\nPurpose of week: Post-race recovery: easy Tuesday\, 
- one sub-threshold session Thursday if you feel recovered\, and the long-ru
- n cap stays at 9 miles until your January check-in.\nPhase: Recover from t
- he NYC Marathon DNF and\, on your doctor's advice\, ramp up very slowly th
- rough December\, with long runs capped at 9 miles until 2027. Weeks 3-6 ar
- e a focused 10K build (threshold\, sub-threshold and race-pace work) for t
- he Boca 10K on Dec 27. Reassess in January.\nPace: Easy 9:40-10:30/mi\, HR
-  <=150\nShoe: Skyward X 2\nWeek 7\, 1 Recovery & slow ramp\, 17 mi total\n
- Note: Post-race week: easy Tuesday\, one sub-threshold Thursday only if yo
- u feel recovered\, then reassess at your January check-in.
+DESCRIPTION:Easy 4 mi\nPurpose of week: Holiday week in Boca: easy Tuesday\
+ , one sub-threshold session Thursday by effort in the heat\, easy Sunday. 
+ The long-run cap stays at 9 miles until your January check-in.\nPhase: Rec
+ over from the NYC Marathon DNF and\, on your doctor's advice\, ramp up ver
+ y slowly through December\, with long runs capped at 9 miles until 2027. W
+ eeks 3-5 were a focused 10K-style block; the planned Boca 10K on Dec 27 wa
+ s dropped. Weeks 6-7 are a lighter heat-adaptation stretch in Boca. Reasse
+ ss in January.\nPace: Easy 9:40-10:30/mi\, HR <=150\nShoe: Skyward X 2\nWe
+ ek 7\, 1 Recovery & slow ramp\, 18 mi total\nNote: Boca heat week 2: keep 
+ easy runs truly easy\, sub-threshold Thursday only if you feel recovered\,
+  then reassess at your January check-in.
 END:VEVENT
 BEGIN:VEVENT
 UID:w7-wed-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 TRANSP:TRANSPARENT
 SUMMARY:Run 3.5 mi: Easy run
-DESCRIPTION:Easy 3.5 mi\nPurpose of week: Post-race recovery: easy Tuesday\
- , one sub-threshold session Thursday if you feel recovered\, and the long-
- run cap stays at 9 miles until your January check-in.\nPhase: Recover from
-  the NYC Marathon DNF and\, on your doctor's advice\, ramp up very slowly 
- through December\, with long runs capped at 9 miles until 2027. Weeks 3-6 
- are a focused 10K build (threshold\, sub-threshold and race-pace work) for
-  the Boca 10K on Dec 27. Reassess in January.\nPace: Easy 9:40-10:30/mi\, 
- HR <=150\nShoe: Skyward X 2\nWeek 7\, 1 Recovery & slow ramp\, 17 mi total
- \nNote: Post-race week: easy Tuesday\, one sub-threshold Thursday only if 
- you feel recovered\, then reassess at your January check-in.
+DESCRIPTION:Easy 3.5 mi\nPurpose of week: Holiday week in Boca: easy Tuesda
+ y\, one sub-threshold session Thursday by effort in the heat\, easy Sunday
+ . The long-run cap stays at 9 miles until your January check-in.\nPhase: R
+ ecover from the NYC Marathon DNF and\, on your doctor's advice\, ramp up v
+ ery slowly through December\, with long runs capped at 9 miles until 2027.
+  Weeks 3-5 were a focused 10K-style block; the planned Boca 10K on Dec 27 
+ was dropped. Weeks 6-7 are a lighter heat-adaptation stretch in Boca. Reas
+ sess in January.\nPace: Easy 9:40-10:30/mi\, HR <=150\nShoe: Skyward X 2\n
+ Week 7\, 1 Recovery & slow ramp\, 18 mi total\nNote: Boca heat week 2: kee
+ p easy runs truly easy\, sub-threshold Thursday only if you feel recovered
+ \, then reassess at your January check-in.
 END:VEVENT
 BEGIN:VEVENT
 UID:w7-thu-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 TRANSP:TRANSPARENT
 SUMMARY:Run 4.5 mi: Sub-threshold
 DESCRIPTION:SubT: 1.5 WU\, 4x4' sub-threshold\, 1' jog\, 1 CD\nPurpose of w
- eek: Post-race recovery: easy Tuesday\, one sub-threshold session Thursday
-  if you feel recovered\, and the long-run cap stays at 9 miles until your 
- January check-in.\nPhase: Recover from the NYC Marathon DNF and\, on your 
- doctor's advice\, ramp up very slowly through December\, with long runs ca
- pped at 9 miles until 2027. Weeks 3-6 are a focused 10K build (threshold\,
-  sub-threshold and race-pace work) for the Boca 10K on Dec 27. Reassess in
-  January.\nPace: Reps 8:10-8:30/mi\, HR <=160\; WU/CD easy 9:40-10:30\nSho
- e: Endorphin Speed 6\nWeek 7\, 1 Recovery & slow ramp\, 17 mi total\nNote:
-  Post-race week: easy Tuesday\, one sub-threshold Thursday only if you fee
- l recovered\, then reassess at your January check-in.
+ eek: Holiday week in Boca: easy Tuesday\, one sub-threshold session Thursd
+ ay by effort in the heat\, easy Sunday. The long-run cap stays at 9 miles 
+ until your January check-in.\nPhase: Recover from the NYC Marathon DNF and
+ \, on your doctor's advice\, ramp up very slowly through December\, with l
+ ong runs capped at 9 miles until 2027. Weeks 3-5 were a focused 10K-style 
+ block; the planned Boca 10K on Dec 27 was dropped. Weeks 6-7 are a lighter
+  heat-adaptation stretch in Boca. Reassess in January.\nPace: Reps 8:10-8:
+ 30/mi\, HR <=160\; WU/CD easy 9:40-10:30\nShoe: Endorphin Speed 6\nWeek 7\
+ , 1 Recovery & slow ramp\, 18 mi total\nNote: Boca heat week 2: keep easy 
+ runs truly easy\, sub-threshold Thursday only if you feel recovered\, then
+  reassess at your January check-in.
 END:VEVENT
 BEGIN:VEVENT
 UID:w7-sat-run@training.stulberger.com
@@ -766,21 +782,22 @@ DESCRIPTION:Week 7
 END:VEVENT
 BEGIN:VEVENT
 UID:w7-sun-run@training.stulberger.com
-DTSTAMP:20261127T234829Z
+DTSTAMP:20261221T235900Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 TRANSP:TRANSPARENT
-SUMMARY:Run 5 mi: Easy run
-DESCRIPTION:Easy 5 mi\nPurpose of week: Post-race recovery: easy Tuesday\, 
- one sub-threshold session Thursday if you feel recovered\, and the long-ru
- n cap stays at 9 miles until your January check-in.\nPhase: Recover from t
- he NYC Marathon DNF and\, on your doctor's advice\, ramp up very slowly th
- rough December\, with long runs capped at 9 miles until 2027. Weeks 3-6 ar
- e a focused 10K build (threshold\, sub-threshold and race-pace work) for t
- he Boca 10K on Dec 27. Reassess in January.\nPace: Easy 9:40-10:30/mi\, HR
-  <=150\nShoe: Skyward X 2\nWeek 7\, 1 Recovery & slow ramp\, 17 mi total\n
- Note: Post-race week: easy Tuesday\, one sub-threshold Thursday only if yo
- u feel recovered\, then reassess at your January check-in.
+SUMMARY:Run 6 mi: Easy run
+DESCRIPTION:Easy 6 mi\nPurpose of week: Holiday week in Boca: easy Tuesday\
+ , one sub-threshold session Thursday by effort in the heat\, easy Sunday. 
+ The long-run cap stays at 9 miles until your January check-in.\nPhase: Rec
+ over from the NYC Marathon DNF and\, on your doctor's advice\, ramp up ver
+ y slowly through December\, with long runs capped at 9 miles until 2027. W
+ eeks 3-5 were a focused 10K-style block; the planned Boca 10K on Dec 27 wa
+ s dropped. Weeks 6-7 are a lighter heat-adaptation stretch in Boca. Reasse
+ ss in January.\nPace: Easy 9:40-10:30/mi\, HR <=150\nShoe: Skyward X 2\nWe
+ ek 7\, 1 Recovery & slow ramp\, 18 mi total\nNote: Boca heat week 2: keep 
+ easy runs truly easy\, sub-threshold Thursday only if you feel recovered\,
+  then reassess at your January check-in.
 END:VEVENT
 BEGIN:VEVENT
 UID:w8-mon-strength@training.stulberger.com
